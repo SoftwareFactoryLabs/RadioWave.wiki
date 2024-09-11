@@ -2,6 +2,8 @@
 
 This wiki is intended to describe and discuss software that controls a hybrid phone/radio device for amateur radio, such as the RFinder® or ComJot™ radios. It is an open-source project not affiliated with the products discussed or their respective firms. 
 
+We named this project _RadioWave_ to distinguish it from the commercial products above and their software. 
+
 ### What problem are we trying to solve?
 
 These and similar devices are ripe for amateur (ham) radio community experimentation. They've historically been closed-source devices that, due to the effort and expense of developing their complex software, have suffered from reliability and support issues. We believe that an open-source attempt to reimplement their software could attract community innovation, invigorate ham operators' experimental interest, and provide a mechanism for community-based support. 
