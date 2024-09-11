@@ -1,6 +1,6 @@
 ## Welcome to the RadioWave Wiki!
 
-This wiki is intended to describe and discuss software that controls a hybrid phone/radio device for amateur radio, such as the RFinder or ComJot radios. It is an open-source project not affiliated with the products discussed or their respective firms. 
+This wiki is intended to describe and discuss software that controls a hybrid phone/radio device for amateur radio, such as the RFinder® or ComJot™ radios. It is an open-source project not affiliated with the products discussed or their respective firms. 
 
 ### What problem are we trying to solve?
 
@@ -19,3 +19,7 @@ At a high level, the above diagram represents the general class of devices under
 We haven't decided on an appropriate open-source license for the project, and we welcome suggestions and comments. 
 
 The GNU [General Public License (GPL)](https://choosealicense.com/licenses/gpl-3.0/) would be the most restrictive. While the GPL allows commercial use of the software, it also forces firms to disclose the source code for _all_ of the technology in a system that incorporates the licensed software. This potential exposure of their intellectual property (IP) makes firms less likely to use GPL-licensed software commercially. We're therefore inclined to adopt the [Lesser General Public License (LGPL)](https://choosealicense.com/licenses/lgpl-3.0/). This license allows commercial use but does not require firms to disclose their IP if they link to the licensed software through arms-length interfaces. Both GPL licenses require contributions of any improvements they make back to the community. 
+
+### Trademarks
+
+_RFinder_ is a registered trademark of RFinder LLC. _ComJot_ is a trademark of ComJoT LLC. 
