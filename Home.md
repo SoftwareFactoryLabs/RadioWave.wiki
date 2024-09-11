@@ -4,11 +4,15 @@ This wiki is intended to describe and discuss software that controls a hybrid ph
 
 ### What problem are we trying to solve?
 
-These and similar devices are ripe for amateur (ham) radio community experimentation. They've historically been closed-source devices that, due to the effort and expense of developing their complex software, have suffered from reliability and support issues. We believe that an open-source attempt to reimagine their software could attract community innovation, invigorate ham operators' experimental mindset, and provide a mechanism for community-based support. 
+These and similar devices are ripe for amateur (ham) radio community experimentation. They've historically been closed-source devices that, due to the effort and expense of developing their complex software, have suffered from reliability and support issues. We believe that an open-source attempt to reimplement their software could attract community innovation, invigorate ham operators' experimental interest, and provide a mechanism for community-based support. 
 
 So we'd like to attract two audiences: software development-minded hams who can contribute to building the software, and innovation-minded hams willing to experiment with new technology. 
 
 ### Overview of the technology
+
+![Overview diagram](https://github.com/user-attachments/assets/978752ec-2cd6-4599-998d-ccf2126502ed)
+
+At a high level, the above diagram represents the general class of devices under consideration. A user interacts with an Android (or similar) device, which provides the user interface (UI). This Android UI communicates, often using a serial interface, possibly supplemented with GPIO control lines, with a separate radio frequency (RF) module that implements the radio portion of the system. Many existing devices integrate these components into a single housing. 
 
 ### Licensing
 
